@@ -1,0 +1,63 @@
+---
+layout: default
+title: ステカレ｜出張が多いビジネスパーソンのカレンダー
+kind: home
+---
+<section class="hero">
+<div class="wrap hero-in">
+<div class="copy">
+<h1><span class="nb">「その日、<em>東京</em>いる？」</span><br>に即答。</h1>
+<p>出張が多いビジネスパーソンのカレンダー。予定と一緒に「どこにいるか」が帯で並びます。</p>
+{% include store.html %}
+</div>
+<div class="hero-phone"><img src="{{ site.baseurl }}/assets/month.webp" width="720" height="1514" alt="ステカレの月表示。12月の予定と、福岡・札幌・仙台・東京の滞在地が色の帯で並んでいる"></div>
+</div>
+<div class="rail" id="rail"><fieldset class="train" id="train"><legend class="vh">12月の日付を選ぶ</legend></fieldset></div>
+<div class="wrap answer" aria-live="polite"><p id="q">12月16日、東京いる？</p><p id="a">います。</p><p class="hint">窓の日付を押すと、その日の居場所を答えます</p></div>
+</section>
+
+<section class="wrap features">
+<article class="f count">
+<div class="txt"><h2>今月の出張日数、<br>もう数えない。</h2><p>どこに何日いたかを、自動で集計します。移動日は、前後の滞在地に半日ずつ数えます。</p></div>
+<div class="tally" role="img" aria-label="12月の滞在日数。福岡18日、札幌6日、東京4日、仙台3日">
+<div style="--d:18;--c:var(--lime);--t:#26360A"><b>福岡</b><span>18日</span></div>
+<div style="--d:6;--c:var(--pink);--t:#4D1033"><b>札幌</b><span>6日</span></div>
+<div style="--d:4;--c:var(--blue);--t:#17214F"><b>東京</b><span>4日</span></div>
+<div style="--d:3;--c:var(--beige);--t:#40280F"><b>仙台</b><span>3日</span></div>
+</div>
+</article>
+<article class="f shot" style="--bg:#DDF3F9">
+<div class="txt"><h2>旅先の移動も、<br>ひと目で。</h2><p>「沖縄」の中に、那覇・名護・石垣島。大きな滞在の中に、泊まる街を並べて表示します。</p></div>
+<img loading="lazy" src="{{ site.baseurl }}/assets/trip.webp" width="720" height="1514" alt="8月の月表示。沖縄の帯の下に、那覇・名護・石垣島の帯が並んでいる">
+</article>
+<article class="f shot low" style="--bg:#E0E6FB">
+<div class="txt"><h2>話すように、<br>打つだけ。</h2><p>「12日から15日まで東京」と打つと、開始日と終了日まで入ります。</p></div>
+<img loading="lazy" src="{{ site.baseurl }}/assets/input.webp" width="720" height="1514" alt="滞在地を追加する画面。文章から開始日と終了日が入力されている">
+</article>
+<article class="f shot" style="--bg:#E6F6C9">
+<div class="txt"><h2>1年の動きが、<br>1画面に。</h2><p>12か月を滞在地の色で塗り分け。どこに何日いたか、色で振り返れます。</p></div>
+<img loading="lazy" src="{{ site.baseurl }}/assets/year.webp" width="720" height="1514" alt="2026年の年表示。12か月が滞在地の色で塗り分けられている">
+</article>
+<article class="f shot" style="--bg:#FFECD8">
+<div class="txt"><h2>明日の移動を、<br>前日にお知らせ。</h2><p>移動日の前日と、予定の前に通知します。時刻は自由に変えられます。</p></div>
+<img loading="lazy" src="{{ site.baseurl }}/assets/notice.webp" width="720" height="1514" alt="ロック画面に「明日から東京」と通知が出ている">
+</article>
+</section>
+
+<section class="wrap facts">
+<h2>毎日の予定表としても。</h2>
+<dl>
+<div><dt>祝日と六曜</dt><dd>日本の祝日と、大安・仏滅などを表示します。</dd></div>
+<div><dt>カレンダーの取り込み</dt><dd>iPhone の標準カレンダーから予定をコピーできます。元の予定は変わりません。</dd></div>
+<div><dt>iCloud で同期</dt><dd>同じ Apple Account の端末に、同じ予定が出ます。</dd></div>
+<div><dt>広告なし、会員登録なし</dt><dd>予定は端末とご自身の iCloud にだけ保存。開発者は見られません。</dd></div>
+</dl>
+</section>
+
+<section class="end"><div class="wrap">
+<img src="{{ site.baseurl }}/assets/icon.png" width="112" height="112" alt="ステカレのアイコン">
+<h2>次の出張から、使ってみませんか。</h2>
+{% include store.html %}
+<p>iOS 17 以降の iPhone に対応</p>
+</div></section>
+<script src="{{ site.baseurl }}/assets/train.js"></script>

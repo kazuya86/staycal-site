@@ -1,5 +1,11 @@
 title: ステカレ
-description: 出張が多いビジネスパーソンのカレンダー
+description: 予定と「どこにいるか」がひと目でわかる、出張が多いビジネスパーソンのカレンダー。
 lang: ja
-theme: jekyll-theme-primer
+url: https://kazuya86.github.io
+baseurl: /staycal-site
+
+# App Store で公開したら、数字の ID を入れる（例："1234567890"）。
+# 入れると、ボタンが「App Store で入手」に変わる。
+app_store_id: ""
+
 exclude: [README.md]
