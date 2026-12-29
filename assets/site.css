@@ -1,4 +1,4 @@
-@font-face{font-family:Rounded;font-weight:800;src:url(rounded.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Rounded;font-weight:800;src:url(rounded.woff2?v=2) format("woff2");font-display:swap}
 :root{color-scheme:light;--ink:#18203F;--sub:#4C5475;--sky:#5B7BEA;--deep:#22327F;--paper:#FFFEF7;--line:#DEDBD2;--sun:#FFA24D;
 --lime:#B3DF62;--pink:#EE9FCA;--blue:#9FAFEE;--beige:#DCB88E;--head:Rounded,"Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif}
 *{box-sizing:border-box}
@@ -71,7 +71,10 @@ a.store:hover{background:#E9EEFF}
 .shot img{width:min(330px,82%);margin:36px auto 0;flex:none}
 .low{position:relative}
 .low .txt{position:relative;z-index:1;background:var(--bg);padding-bottom:28px}
-.low img{position:absolute;bottom:-44px;left:0;right:0;margin:0 auto}
+.low img{width:min(300px,82%);position:absolute;bottom:-48px;left:0;right:0;margin:0 auto}
+
+.voice{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:12px 20px 12px 16px;border-radius:99px;background:#3F66DC;color:#fff;font-weight:700;white-space:nowrap}
+.voice svg{flex:none}
 
 .facts{padding-bottom:104px}
 .facts h2{font-size:clamp(27px,3.4vw,38px);margin-bottom:28px}
@@ -106,7 +109,7 @@ footer nav a{color:var(--ink);font-weight:600;text-decoration:none;padding:10px 
 .bands{top:82px;height:25px}.bands i{height:25px;font-size:14px}
 .features{grid-template-columns:1fr;padding:64px 0;gap:20px}
 .count{display:block}.count .txt,.txt{padding:32px 26px 0}.tally{padding:28px 26px 32px}
-.shot{height:600px}.shot img{width:270px}.low .txt{padding-bottom:22px}
+.voice{padding-inline:12px 8px;font-size:15px}.shot{height:600px}.low{height:640px}.shot img{width:270px}.low .txt{padding-bottom:22px}
 .facts{padding-bottom:72px}.facts dl{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
